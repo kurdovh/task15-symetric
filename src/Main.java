@@ -12,7 +12,7 @@ public class Main {
         int reversedNumber = 0;
         int oldNumber = number;
 
-        for (int i = 0; 0 < number; i++) {
+        while (0 < number) {
 
 
             int lastDigit = number % 10;
@@ -21,10 +21,6 @@ public class Main {
 
             number = number / 10;
 
-//            if (reversedNumber == number) {
-//                System.out.println("number is sym");
-//            } else {
-//                System.out.println("number is not sym");
 
 
         }
